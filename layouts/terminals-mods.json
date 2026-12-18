@@ -1,0 +1,186 @@
+{
+  "id": "root",
+  "cloned_from": {
+    "name": "terminals",
+    "version": "0.1.21"
+  },
+  "type": "column",
+  "children": [
+    {
+      "id": "tabs",
+      "type": "block",
+      "content": {
+        "mod": "terminals-bar-mods"
+      },
+      "size": {
+        "px": 38
+      },
+      "window_drag": true
+    },
+    {
+      "id": "work",
+      "type": "row",
+      "gap": 8,
+      "children": [
+        {
+          "id": "sidebar",
+          "type": "column",
+          "gap": 8,
+          "size": {
+            "px": 240
+          },
+          "min": 180,
+          "max": 420,
+          "children": [
+            {
+              "id": "usage-side",
+              "type": "block",
+              "size": {
+                "px": 62
+              },
+              "content": {
+                "mod": "agent-usage",
+                "props": {
+                  "role": "side"
+                }
+              }
+            },
+            {
+              "id": "spaces",
+              "type": "block",
+              "size": {
+                "weight": 1
+              },
+              "min": 90,
+              "content": {
+                "mod": "spaces"
+              }
+            },
+            {
+              "id": "agents",
+              "type": "block",
+              "size": {
+                "weight": 1
+              },
+              "min": 90,
+              "content": {
+                "mod": "agents-mods"
+              }
+            }
+          ]
+        },
+        {
+          "id": "center",
+          "type": "column",
+          "gap": 8,
+          "children": [
+            {
+              "id": "main",
+              "type": "block",
+              "content": {
+                "tab": "active",
+                "pane": {
+                  "header": {
+                    "content": {
+                      "mod": "terminals-pane"
+                    },
+                    "height": 38
+                  },
+                  "background": "#17191c",
+                  "border": {
+                    "width": 1,
+                    "color": "border"
+                  },
+                  "focus": {
+                    "width": 1,
+                    "color": "#33363b"
+                  },
+                  "radius": 12,
+                  "gap": 8,
+                  "lone": true
+                }
+              }
+            }
+          ],
+          "min": 420
+        },
+        {
+          "id": "mods",
+          "type": "block",
+          "content": {
+            "mod": "mod-list"
+          },
+          "size": {
+            "px": 280
+          },
+          "min": 180,
+          "max": 420
+        }
+      ]
+    },
+    {
+      "id": "status",
+      "type": "block",
+      "size": {
+        "px": 18
+      },
+      "content": {
+        "mod": "workspace-status-mods"
+      }
+    }
+  ],
+  "background": "#131619",
+  "padding": [
+    6,
+    6
+  ],
+  "theme": "graphite",
+  "colors": {
+    "accent": "#3b82f6",
+    "background": "#131619",
+    "border": "#25282c",
+    "dim": "#8b8f95",
+    "foreground": "#e8e9eb",
+    "hover": "#ffffff0d",
+    "muted": "#a9adb3",
+    "raised": "#202225",
+    "selection": "#264f78",
+    "surface": "#17191c",
+    "terminal_foreground": "#e6e7e9"
+  },
+  "font_size": 15,
+  "gap": 8,
+  "titlebar": "none",
+  "traffic_lights": [
+    16,
+    18
+  ],
+  "title": "Terminals + Mods",
+  "preview": "layouts/terminals-mods.svg",
+  "options": {
+    "mods_panel": {
+      "kind": "switch",
+      "label": "Panel de mods",
+      "default": true,
+      "set": {
+        "off": {
+          "mods": {
+            "hidden": true
+          }
+        }
+      }
+    },
+    "status_bar": {
+      "kind": "switch",
+      "label": "Fila de estado",
+      "default": true,
+      "set": {
+        "off": {
+          "status": {
+            "hidden": true
+          }
+        }
+      }
+    }
+  }
+}
